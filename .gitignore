@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+tests/
+docs/
+
+# Virtual environments
+.venv
+
+# Local configuration and persisted vector data
+.env
+.env.example
+.chroma/
+
+# Tooling output
+.ruff_cache/
+.pytest_cache/
+graph.png
